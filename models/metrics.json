@@ -1,0 +1,111 @@
+{
+  "demand": {
+    "task": "Demand forecasting (7 days ahead)",
+    "target": "consumption",
+    "train_rows": 33744,
+    "test_rows": 17184,
+    "train_period": "2023-01-29 to 2024-12-31",
+    "test_period": "2025-01-01 to 2025-12-24",
+    "results": {
+      "Naive (yesterday)": {
+        "MAE": 210.157,
+        "RMSE": 534.464,
+        "R2": 0.9503,
+        "MAPE_pct": 13.74
+      },
+      "Moving Average (7d)": {
+        "MAE": 171.644,
+        "RMSE": 473.879,
+        "R2": 0.961,
+        "MAPE_pct": 11.18
+      },
+      "Linear Regression": {
+        "MAE": 192.041,
+        "RMSE": 454.595,
+        "R2": 0.9641,
+        "MAPE_pct": 127.71,
+        "train_seconds": 0.1
+      },
+      "Random Forest": {
+        "MAE": 133.707,
+        "RMSE": 319.748,
+        "R2": 0.9822,
+        "MAPE_pct": 8.7,
+        "train_seconds": 26.5
+      }
+    },
+    "rf_feature_importance": {
+      "lag_1": 0.7712,
+      "roll_7": 0.1314,
+      "lag_28": 0.0342,
+      "lag_14": 0.0143,
+      "doy_sin": 0.0095,
+      "lag_7": 0.0077,
+      "roll_28": 0.0076,
+      "terrain_plain": 0.005,
+      "item_id_I02": 0.003,
+      "dow": 0.0029,
+      "terrain_desert": 0.0026,
+      "doy_cos": 0.0024,
+      "item_id_I01": 0.0019,
+      "temp_c": 0.0018,
+      "altitude_m": 0.001
+    }
+  },
+  "eta": {
+    "task": "Delivery-time estimation",
+    "target": "actual_hours",
+    "train_rows": 4065,
+    "test_rows": 1875,
+    "train_period": "2023-01-01 to 2024-12-31",
+    "test_period": "2025-01-01 to 2025-12-31",
+    "results": {
+      "Planned hours (as given)": {
+        "MAE": 4.496,
+        "RMSE": 28.166,
+        "R2": 0.5958,
+        "MAPE_pct": 12.84
+      },
+      "Mean per depot+mode": {
+        "MAE": 4.536,
+        "RMSE": 26.158,
+        "R2": 0.6514,
+        "MAPE_pct": 13.33
+      },
+      "Linear Regression": {
+        "MAE": 4.267,
+        "RMSE": 23.412,
+        "R2": 0.7207,
+        "MAPE_pct": 33.19,
+        "train_seconds": 0.0
+      },
+      "Random Forest": {
+        "MAE": 2.043,
+        "RMSE": 13.698,
+        "R2": 0.9044,
+        "MAPE_pct": 7.45,
+        "train_seconds": 1.4
+      }
+    },
+    "rf_feature_importance": {
+      "planned_hours": 0.8074,
+      "road_closed": 0.107,
+      "snowfall_cm": 0.0377,
+      "distance_km": 0.0162,
+      "terrain_hilly": 0.0063,
+      "visibility_km": 0.0061,
+      "rainfall_mm": 0.0053,
+      "terrain_mountain": 0.0051,
+      "load_tonnes": 0.0041,
+      "transport_mode_mule": 0.0027,
+      "month": 0.0014,
+      "transport_mode_truck": 0.0006,
+      "transport_mode_air": 0.0001,
+      "terrain_desert": 0.0,
+      "terrain_plain": 0.0
+    }
+  },
+  "split": "chronological",
+  "test_start": "2025-01-01",
+  "seed": 42
+}

@@ -1,0 +1,12 @@
+# Runtime dependencies for the dashboard and pipeline.
+# Pinned to the versions the saved models (models/*.pkl) were trained with,
+# so they load identically on Streamlit Community Cloud (choose Python 3.12).
+pandas==2.3.3
+numpy==2.0.2
+scikit-learn==1.6.1
+joblib==1.5.3
+plotly==7.1.0
+streamlit==1.50.0
+folium==0.20.0
+streamlit-folium==0.25.3
+pytest>=7.4

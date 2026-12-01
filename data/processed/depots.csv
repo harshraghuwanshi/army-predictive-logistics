@@ -1,0 +1,9 @@
+depot_id,name,terrain,altitude_m,lat,lon,lead_time_days,hub
+D01,Depot Alpha (High Altitude),mountain,4200,34.9,77.2,7,Hub North
+D02,Depot Bravo (Mountain Pass),mountain,3600,32.8,78.1,6,Hub North
+D03,Depot Charlie (Hill Station),hilly,1900,31.1,77.6,4,Hub North
+D04,Depot Delta (Hill Forest),hilly,1200,27.3,94.1,5,Hub East
+D05,Depot Echo (Desert West),desert,250,26.9,70.9,3,Hub West
+D06,Depot Foxtrot (Desert Border),desert,180,25.6,71.5,4,Hub West
+D07,Depot Golf (Northern Plains),plain,230,30.7,74.9,2,Hub North
+D08,Depot Hotel (Eastern Plains),plain,90,26.1,91.6,3,Hub East

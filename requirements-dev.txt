@@ -1,0 +1,5 @@
+# Extra tools for the EDA notebook (not needed to run or deploy the dashboard)
+-r requirements.txt
+matplotlib>=3.7
+seaborn>=0.12
+jupyter

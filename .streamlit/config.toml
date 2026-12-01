@@ -1,0 +1,33 @@
+# Tactical Command Centre theme — matches the CSS variables in app/theme.py
+[client]
+showSidebarNavigation = false   # custom nav (display names) is rendered by app/theme.py
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#C3B091"              # khaki: sliders, focus rings, primary buttons
+backgroundColor = "#0F1410"           # olive-black
+secondaryBackgroundColor = "#1A2119"  # surface: inputs, sidebar, dataframe header
+textColor = "#E8E4D8"
+linkColor = "#D8CBA8"
+borderColor = "#3A4632"
+dataframeBorderColor = "#2E3829"
+dataframeHeaderBackgroundColor = "#232C21"
+codeBackgroundColor = "#161C15"
+redColor = "#E5484D"
+orangeColor = "#F5A524"
+yellowColor = "#F5A524"
+greenColor = "#46A758"
+blueColor = "#7FA7C9"
+font = "Rajdhani:https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap"
+headingFont = "Black Ops One:https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+baseFontSize = 16
+baseRadius = "small"
+showWidgetBorder = true
+chartCategoricalColors = ["#D8B86A", "#7FA7C9", "#FF9933", "#9CC069", "#C792EA", "#4FC1B0", "#E8E4D8", "#B0A48A"]
+
+[theme.sidebar]
+backgroundColor = "#141A13"
+secondaryBackgroundColor = "#1A2119"
+borderColor = "#2E3829"

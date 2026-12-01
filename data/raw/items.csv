@@ -1,0 +1,7 @@
+item_id,name,unit,safety_stock_days
+I01,Rations,packs,10
+I02,Fuel,litres,7
+I03,Medical Supplies,kits,14
+I04,Winter Clothing,sets,20
+I05,Vehicle Spares,units,15
+I06,Drinking Water,litres,5
